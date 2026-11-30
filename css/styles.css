@@ -62,6 +62,10 @@ section{padding:56px 0}
 .k{display:inline-block}
 .page-title{background:linear-gradient(180deg,var(--green-200),var(--yellow-100));padding:44px 0 36px;text-align:center}
 .page-title p{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
+.jump a{background:var(--card);border:1.5px solid var(--green-500);color:var(--green-700);padding:4px 14px;border-radius:999px;font-size:.92rem;font-weight:700;text-decoration:none}
+.jump a:hover{background:var(--green-200)}
+h2[id],#calc{scroll-margin-top:84px}
 
 /* 按鈕 */
 .btn{display:inline-block;padding:12px 26px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;margin:4px;transition:transform .15s}
