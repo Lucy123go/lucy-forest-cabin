@@ -1,4 +1,4 @@
-/* 露西的森林小屋 — 綠色與黃色的自然色系（無純黑、純白） */
+/* 露西的有機育兒 — 綠色與黃色的自然色系（無純黑、純白） */
 :root{
   --bg:#fbf6e0;          /* 奶油米黃 背景 */
   --bg-soft:#f3ecc9;     /* 淺麥黃 區塊 */
@@ -53,6 +53,7 @@ section{padding:56px 0}
 
 /* 首頁 Hero */
 .hero{background:linear-gradient(180deg,var(--green-200) 0%,var(--yellow-100) 100%);padding:72px 0 64px;text-align:center;position:relative;overflow:hidden}
+.hero p.slogan{font-family:"Noto Serif TC",serif;font-size:1.05rem;font-weight:600;color:var(--green-700);max-width:640px;margin:0 auto 14px;line-height:1.8}
 .hero p.lead{font-size:1.15rem;max-width:620px;margin:0 auto 28px}
 .hero .leaves{font-size:2rem;letter-spacing:.4em;margin-bottom:8px}
 .page-title{background:linear-gradient(180deg,var(--green-200),var(--yellow-100));padding:44px 0 36px;text-align:center}
