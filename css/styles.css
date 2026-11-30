@@ -57,6 +57,7 @@ section{padding:56px 0}
 .hero .slogan span{display:block;text-wrap:balance}
 .hero .slogan .s1{font-size:.9rem;font-weight:400;color:var(--green-900)}
 .hero .slogan .s2{font-size:1.1rem;font-weight:700;color:var(--green-700);margin-top:6px}
+.hero .slogan .s3{font-family:var(--font);font-size:.95rem;font-weight:400;color:var(--green-900);margin-top:12px;line-height:1.8}
 .hero p.slogan::after{content:"";display:block;width:44px;height:3px;border-radius:2px;background:var(--yellow-500);margin:16px auto 0}
 .hero p.lead{font-size:1rem;line-height:1.8;max-width:560px;margin:0 auto 22px}
 .hero .leaves{font-size:2rem;letter-spacing:.4em;margin-bottom:8px}
