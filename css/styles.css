@@ -213,3 +213,7 @@ article.entry{background:var(--card);border:1px solid var(--line);border-radius:
 .quote{margin:0;display:flex;flex-direction:column;gap:6px}
 .quote blockquote{margin:0;padding-left:12px;border-left:4px solid var(--yellow-500);font-size:.95rem}
 .quote figcaption{margin-top:auto;text-align:right;color:var(--brown);font-size:.88rem}
+
+.photo-wide{margin:20px 0 4px}
+.photo-wide img{width:100%;height:auto;border-radius:14px;border:3px solid var(--yellow-300);box-shadow:var(--shadow);display:block}
+.photo-wide figcaption{text-align:center;font-size:.88rem;color:var(--brown);margin-top:8px}
