@@ -226,3 +226,21 @@ article.entry{background:var(--card);border:1px solid var(--line);border-radius:
 @media (max-width:560px){.rec{grid-template-columns:1fr}.rec img{width:100px;height:100px}}
 
 [hidden]{display:none!important}
+
+/* 最新文章跑馬燈 */
+.ticker{background:var(--yellow-100);border-bottom:1px solid var(--line)}
+.ticker-in{display:flex;align-items:center;gap:12px;max-width:1080px;margin:0 auto;padding:8px 16px}
+.ticker-label{flex:none;background:var(--yellow-500);color:var(--green-900);font-weight:700;font-size:.85rem;padding:2px 12px;border-radius:999px;white-space:nowrap}
+.ticker-view{flex:1;overflow:hidden;min-width:0}
+.ticker-track{display:inline-flex;white-space:nowrap;will-change:transform}
+.ticker-track.run{animation:tickerMove linear infinite}
+.ticker:hover .ticker-track.run,.ticker:focus-within .ticker-track.run{animation-play-state:paused}
+.ticker-set{display:inline-block}
+.ticker a{color:var(--green-700);font-weight:700;text-decoration:none;font-size:.95rem}
+.ticker a:hover{text-decoration:underline;color:var(--brown)}
+.ticker time{margin-left:8px;font-weight:400;font-size:.8rem;color:var(--brown)}
+.ticker .sep{margin:0 22px;color:var(--yellow-500)}
+.ticker.static .ticker-view{overflow-x:auto}
+.ticker.static .ticker-track{white-space:normal}
+@keyframes tickerMove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ticker-track.run{animation:none}}
