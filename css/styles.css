@@ -224,3 +224,5 @@ article.entry{background:var(--card);border:1px solid var(--line);border-radius:
 .rec h4{margin:0 0 2px;color:var(--green-700);font-family:var(--font-serif);font-size:1.1rem}
 .rec p{margin:0 0 .6em;font-size:.95rem}
 @media (max-width:560px){.rec{grid-template-columns:1fr}.rec img{width:100px;height:100px}}
+
+[hidden]{display:none!important}
