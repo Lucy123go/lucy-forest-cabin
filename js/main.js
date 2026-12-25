@@ -14,6 +14,10 @@
     try{history.replaceState(null,'',cat==='all'?location.pathname:'#'+cat);}catch(e){}
   }
   chips.forEach(function(c){c.addEventListener('click',function(){apply(c.dataset.filter);});});
-  var h=location.hash.slice(1);
-  if(h&&document.querySelector('.chip[data-filter="'+h+'"]')) apply(h);
+  function fromHash(){
+    var h=location.hash.slice(1);
+    if(h&&document.querySelector('.chip[data-filter="'+h+'"]')){apply(h);return true;}
+  }
+  fromHash();
+  window.addEventListener('hashchange',function(){if(fromHash()) document.querySelector('.chips').scrollIntoView();});
 })();
